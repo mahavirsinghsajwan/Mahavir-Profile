@@ -1,20 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mahavir Profile</title>
+<title>Mahavir Sajwan | Senior Frontend Developer</title>
+<meta name="description" content="Mahavir Sajwan, Senior Frontend Developer in Chandigarh, India. WordPress, Shopify and front-end development.">
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;text-align:center;padding:24px}
-h1{font-size:2.5rem;margin:0 0 8px}
-p{color:#94a3b8}
+:root{--bg:#f6f7f9;--card:#fff;--text:#1b1f27;--muted:#5d6675;--accent:#0a66c2;--line:#e3e6eb}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#181c22;--text:#e8ebf0;--muted:#9aa3b2;--accent:#6cb1ff;--line:#2a303a}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:32px 20px}
+section,header{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;margin-bottom:18px}
+.avatar{width:84px;height:84px;border-radius:50%;background:var(--accent);color:var(--card);display:grid;place-items:center;font-size:30px;font-weight:700;margin-bottom:16px}
+h1{font-size:2rem;line-height:1.2}
+h2{font-size:1.15rem;margin-bottom:16px}
+h3{font-size:1rem}
+.role{font-size:1.1rem;color:var(--accent);font-weight:600;margin-top:4px}
+.muted{color:var(--muted);font-size:.93rem}
+.btn{display:inline-block;margin-top:18px;padding:9px 20px;border-radius:999px;background:var(--accent);color:var(--card);text-decoration:none;font-weight:600}
+.item+.item{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+li{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.93rem}
+footer{text-align:center}
 </style>
 </head>
 <body>
 <main>
-<h1>Mahavir</h1>
-<p>My profile website is coming soon.</p>
-<p>This is a placeholder page.</p>
+  <header>
+    <div class="avatar" aria-hidden="true">MS</div>
+    <h1>Mahavir Sajwan</h1>
+    <p class="role">Senior Frontend Developer</p>
+    <p class="muted">Chandigarh, India</p>
+    <a class="btn" href="https://www.linkedin.com/in/mahavir-sajwan-683268269/">Connect on LinkedIn</a>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>Frontend developer working with WordPress, Shopify and PSD-to-WordPress builds. Currently Sr. Web Developer at CodeZal AI, after more than eight years at UIUX.STUDIO.</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="item">
+      <h3>Sr. Web Developer</h3>
+      <p>CodeZal AI · Full-time</p>
+      <p class="muted">Apr 2026 – Present · Saudi Arabia (Remote)</p>
+    </div>
+    <div class="item">
+      <h3>Senior Frontend Developer</h3>
+      <p>UIUX.STUDIO · Full-time</p>
+      <p class="muted">Dec 2017 – Mar 2026 · Sahibzada Ajit Singh Nagar, Punjab (On-site)</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>Front-End Development</li>
+      <li>WordPress</li>
+      <li>WordPress Development</li>
+      <li>PSD to WordPress</li>
+      <li>Shopify</li>
+      <li>Adobe Photoshop</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <h3>Punjab University</h3>
+    <p>Master of Computer Applications (MCA), Computer Systems Networking and Telecommunications</p>
+  </section>
+
+  <footer class="muted">© 2026 Mahavir Sajwan</footer>
 </main>
 </body>
 </html>
